@@ -1,0 +1,133 @@
+<%- include('partials/header'); %>
+    
+    <div id="home">
+        <section class="container">
+            <h1>Discover Delicious Recipes</h1>
+            <p>Find the perfect recipe for any occasion. Search by title or ingredients to create mouth-watering dishes.</p>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search by recipe title or ingredients...">
+                <button class="search-btn" id="searchBtn">Search</button>
+            </div>
+        </section>
+
+        <div class="loading-animation" id="loading-animation">
+            <div class="rect rect1"></div>
+            <div class="rect rect2"></div>
+            <div class="rect rect3"></div>
+            <div class="rect rect4"></div>
+        </div>  
+        <div id="result-container-wrapper">
+            <section id="result-container">
+             
+            </section>
+        </div>
+        
+
+
+        <div class="recipe-container">
+            <div class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e"
+                    alt="Creamy Garlic Pasta"
+                    class="recipe-img">
+
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Creamy Garlic Pasta</h2>
+                
+
+
+                    <h3>Ingredients</h3>
+                    <ul>
+                        <li>Pasta – 200g</li>
+                        <li>Butter – 2 tbsp</li>
+                        <li>Garlic – 4 cloves</li>
+                        <li>Fresh cream – 1 cup</li>
+                        <li>Cheese – ¼ cup</li>
+                        <li>Salt & Pepper</li>
+                    </ul>
+
+                    <h3>Steps</h3>
+                    <ol>
+                        <li>Boil pasta in salted water.</li>
+                        <li>Sauté garlic in butter.</li>
+                        <li>Add cream and cheese.</li>
+                        <li>Mix pasta and serve hot.</li>
+                    </ol>
+                </div>
+            </div>
+
+
+
+
+            <div class="recipe-card">
+                <img
+                src="../images/crispy.jpeg"
+                alt="Crispy Chicken Fry"
+                class="recipe-img"
+              />
+              
+            
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Crispy Chicken Fry</h2>
+                    
+            
+                    <h3>Ingredients</h3>
+                    <ul>
+                        <li>Chicken – 500g</li>
+                        <li>Ginger garlic paste – 1 tbsp</li>
+                        <li>Red chili powder – 1½ tsp</li>
+                        <li>Turmeric powder – ½ tsp</li>
+                        <li>Corn flour – 2 tbsp</li>
+                        <li>Salt – to taste</li>
+                        <li>Oil – for frying</li>
+                    </ul>
+            
+                    <h3>Steps</h3>
+                    <ol>
+                        <li>Marinate chicken with spices and rest for 30 minutes.</li>
+                        <li>Heat oil in a pan on medium flame.</li>
+                        <li>Add chicken pieces and fry till golden and crispy.</li>
+                        <li>Drain excess oil and serve hot.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <img src="../images/masala_dosa.jpg"
+                     alt="Masala Dosa"
+                     class="recipe-img">
+            
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Masala Dosa</h2>
+                    
+                    <h3>Ingredients</h3>
+                    <ul>
+                        <li>Dosa batter – 2 cups</li>
+                        <li>Potato – 3 boiled</li>
+                        <li>Onion – 1</li>
+                        <li>Mustard seeds – 1 tsp</li>
+                        <li>Curry leaves</li>
+                        <li>Salt – to taste</li>
+                    </ul>
+            
+                    <h3>Steps</h3>
+                    <ol>
+                        <li>Prepare potato masala.</li>
+                        <li>Spread batter on hot tawa.</li>
+                        <li>Add masala and fold dosa.</li>
+                        <li>Serve hot with chutney.</li>
+                    </ol>
+                </div>
+            </div>
+            
+            
+
+        </div>
+
+       
+    </div>
+
+
+    <script src="/js/script.js" defer></script>
+    <%- include('partials/footer'); %>
+

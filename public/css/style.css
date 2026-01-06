@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Dosis:wght@200..800&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=League+Spartan:wght@100..900&family=Momo+Trust+Display&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Google Sans Flex", sans-serif;
+}
+
+body{
+    background-color: #F8F9FA;
+}
+
+/* ==================== Header ================ */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    align-items: center;
+}
+
+nav .logo{
+    color: #FF6B6B;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+nav a{
+    color: black;
+    padding-bottom: .5rem;
+    transition: 1s ;
+}
+
+nav a:hover{
+    border-bottom: 1px solid #FF6B6B;
+
+}
+
+.nav-links{
+    display: flex;
+    gap: 1rem;
+    align-items: center;   
+}
+
+.auth-buttons{
+    display: flex;
+    gap: 1rem;
+}
+
+ button{
+    padding: .5rem 1rem;
+    border: none;
+    border-radius: .1rem;
+    cursor: pointer;
+    border: 1px solid gray;
+}
+
+
+#btn-logout{
+    border:1px solid #FF6B6B;
+    background-color: #ffffff;
+    color: #FF6B6B;
+}
+
+#btn-signup{
+    background-color: #FF6B6B;
+    color: #ffffff;
+}
+
+nav{
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* ==================  Home ======================= */
+#home{
+    display: flex;
+    flex-direction: column;
+}
+#home .container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    gap: 1.5rem;
+    background-color: #FF6B6B;
+}
+
+#home h1{
+    font-size: 2rem;
+    color:#ffffff;
+    font-weight: 900;
+}
+
+#home p{
+    font-weight: 400;
+    color: white;
+}
+#home .container .search-container{
+    display: flex;
+    background-color:white;
+    gap:1rem;
+    border-radius: 10rem;
+
+}
+
+#home .container .search-container input{
+    width: 500px;
+    padding: .8rem;
+    border-radius: 10rem;
+    border: none;
+    outline: none;
+}
+
+#home .container .search-container button{
+    border-top-right-radius: 10rem;
+    border-bottom-right-radius: 10rem;
+    background-color: #FF6B6B;
+    border: none;
+    color: #ffffff;
+    padding: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.1rem;
+    box-shadow: 0px 0px 5px gray;
+}
+
+
+
+
+/*  ======================= About Us ===================*/
+#about,
+#contact,
+#signup,
+#login{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+#about h1{
+    text-align: center;
+}
+
+#about .container{
+  
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    line-height: 1.5rem;
+    font-size: 1rem;
+    text-align: justify;
+    background-color: #ffffff;
+}
+
+#about .container p{
+    text-align: justify;
+    text-indent: 3rem;
+}
+
+
+/*  ============= Contact Us =============== */
+#contact .contact-info{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#contact h1{
+    text-align: center;
+}
+
+.contact-item{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+i{
+    color: #FF6B6B;
+    font-size: 1.3rem;
+}
+
+/* ============= Sign up and Login ======================= */
+#loginForm,
+#signupForm{
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    background-color:#FFFFFF;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+#login h2,
+#signup h2{
+    text-align: center;
+}
+
+
+#loginForm .form-group
+,#signupForm .form-group{
+    display: flex;
+    flex-direction: column;
+    gap:1rem
+}
+
+input{
+    border: none;
+    outline: none;
+    border: 1px solid #ddd;
+    border-radius: 4px ;
+    font-size: 1rem;
+    padding: .5rem;
+    transition: all .5s;
+}
+
+input:focus{
+    border-color: #FF6B6B;
+}
+
+.signup-footer,
+.login-footer{
+    text-align: center;
+}
+
+#loginForm button,
+#signupForm button{
+    background-color: #FF6B6B;
+    border-radius: 4px;
+    color: white;
+}
+
+#loginForm button:hover, #signupForm button:hover{
+    background-color: #FF6B6B;
+}
+
+
+
+
+/*  ============ History ================== */
+.history-container{
+    padding: 2rem;
+}
+
+.history-container h2{
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.history-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.history-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+
+/* ===================== Recipe Result ===================== */
+
+#result-container-wrapper{
+    z-index: 100;
+    position: fixed;
+    top: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    backdrop-filter: 10px;
+}
+
+
+#result-container {
+    position: relative;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    height: 90vh;
+    overflow-y: scroll;
+}
+
+.result-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+#result-container h2 {
+    font-size: 2rem;
+    font-weight: 900;
+    text-align: center;
+    color: #FF6B6B;
+}
+
+#result-container h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+    border-left: 5px solid #FF6B6B;
+    padding-left: 0.7rem;
+}
+
+#result-container div {
+    background-color: #fafafa;
+    border-radius: 0.8rem;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+#result-container div p {
+    font-size: 0.95rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+#result-container div hr {
+    border: none;
+    border-bottom: 1px dashed #ddd;
+}
+
+
+#result-container > p {
+    font-size: 0.95rem;
+    line-height: 1.6rem;
+    color: #333;
+    background-color: #fff7f7;
+    padding: 1.2rem;
+    border-radius: 0.8rem;
+}
+
+
+@media (max-width: 600px) {
+    #result-container {
+        padding: 1.3rem;
+    }
+
+    #result-container h2 {
+        font-size: 1.6rem;
+    }
+
+    #result-container h3 {
+        font-size: 1.1rem;
+    }
+}
+
+
+.btnClose{
+    padding: .5rem;
+    background-color: red;
+    color: white;
+    width: 35px;
+    height: 35px;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/* ============Loading animation =================== */
+.loading-animation{
+    display: none;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.rect {
+    height: 60px;
+    width: 20px;
+    background-color: #D21F2A;
+    border-radius: 3px;
+    animation: scalY 1s ease .1s infinite alternate-reverse;
+}
+
+
+.rect1 {
+    transform: scaleY(1);
+    background-color: #45C5BD;
+}
+
+
+.rect2 {
+    transform: scaleY(1);
+    animation-delay: .25s;
+    background-color: #FC6B48;
+}
+
+
+.rect3 {
+    transform: scaleY(1);
+    animation-delay: .50s;
+    background-color: #29273C;
+}
+
+.rect4 {
+    transform: scaleY(1);
+    animation-delay: .75s;
+    background-color: #E13E48;
+}
+
+
+@keyframes scalY {
+    from {
+        transform: scaleY(.5);
+    }
+
+    to {
+        transform: scaleY(1.5);
+    }
+}
+
+
+
+.recipe-container {
+    max-width: 100%;
+    margin-bottom: 10rem;
+    margin-top: 5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.recipe-card {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+.recipe-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.recipe-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.recipe-title {
+    color: #4f46e5;
+    margin-bottom: 6px;
+}
+
+
+
+
+
+h3 {
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+    color: #444;
+}
+/* ==================== Footer ====================*/
+footer{
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    background-color: #FF6B6B;
+    padding: 1rem;
+    color: #ffffff;
+}
+
+footer p{
+    font-size: 1rem;
+
+}
+
+
+
+
+

@@ -1,0 +1,24 @@
+<%- include('partials/header'); %>
+
+    <div class="history-container">
+        <h2>Your History</h2>
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>Recipe Name</th>
+                    <th>Date & Time</th>
+                </tr>
+            </thead>
+            
+            <tbody id="historyBody">
+                <% history.forEach((his)=>{ %>
+                    <tr>
+                        <td><%=his.recipeName %></td>
+                        <td><%=new Date(his.searchedAt).toLocaleString(); %></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+    </div>
+
+<%- include('partials/footer'); %>

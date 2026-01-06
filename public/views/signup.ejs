@@ -1,0 +1,39 @@
+<%- include('partials/login_signup_header'); %>
+
+
+  <div id="signup">
+    <h2 class="auth-title">Create Your Account</h2>
+    <div class="container">
+        <form id="signupForm" action="/signup" method="post">
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required name="name">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required name="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required name="password"> 
+            </div>
+        
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" required name="confirmPassword"> 
+            </div>
+            
+            <button type="submit">Sign Up</button>
+            
+            <div class="signup-footer">
+                Already have an account? <a href="login" data-page="login">Login</a>
+            </div>
+        </form>
+    </div>
+  </div>
+
+  <%- include('partials/footer'); %>
+
